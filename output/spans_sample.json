@@ -1,0 +1,422 @@
+[
+  {
+    "name": "rca_agent.get_metrics_window",
+    "attributes": {
+      "app.alert_id": "ALERT-001",
+      "app.tool": "get_metrics_window"
+    },
+    "duration_ms": 0.473
+  },
+  {
+    "name": "rca_agent.get_logs_window",
+    "attributes": {
+      "app.alert_id": "ALERT-001",
+      "app.tool": "get_logs_window",
+      "app.matched_log_lines": 8
+    },
+    "duration_ms": 1.573
+  },
+  {
+    "name": "rca_agent.synthesize_rca",
+    "attributes": {
+      "gen_ai.system": "anthropic",
+      "gen_ai.request.model": "claude-haiku-4-5-20251001",
+      "gen_ai.usage.input_tokens": 61,
+      "gen_ai.usage.output_tokens": 169,
+      "gen_ai.usage.cost_usd": 0.000906,
+      "app.alert_id": "ALERT-001",
+      "app.simulated_latency_ms": 190.4
+    },
+    "duration_ms": 0.023
+  },
+  {
+    "name": "rca_agent.get_metrics_window",
+    "attributes": {
+      "app.alert_id": "ALERT-002",
+      "app.tool": "get_metrics_window"
+    },
+    "duration_ms": 0.814
+  },
+  {
+    "name": "rca_agent.get_logs_window",
+    "attributes": {
+      "app.alert_id": "ALERT-002",
+      "app.tool": "get_logs_window",
+      "app.matched_log_lines": 5
+    },
+    "duration_ms": 1.109
+  },
+  {
+    "name": "rca_agent.synthesize_rca",
+    "attributes": {
+      "gen_ai.system": "anthropic",
+      "gen_ai.request.model": "claude-haiku-4-5-20251001",
+      "gen_ai.usage.input_tokens": 70,
+      "gen_ai.usage.output_tokens": 179,
+      "gen_ai.usage.cost_usd": 0.000965,
+      "app.alert_id": "ALERT-002",
+      "app.simulated_latency_ms": 120.1
+    },
+    "duration_ms": 0.022
+  },
+  {
+    "name": "rca_agent.get_metrics_window",
+    "attributes": {
+      "app.alert_id": "ALERT-003",
+      "app.tool": "get_metrics_window"
+    },
+    "duration_ms": 0.745
+  },
+  {
+    "name": "rca_agent.get_logs_window",
+    "attributes": {
+      "app.alert_id": "ALERT-003",
+      "app.tool": "get_logs_window",
+      "app.matched_log_lines": 14
+    },
+    "duration_ms": 1.17
+  },
+  {
+    "name": "rca_agent.synthesize_rca",
+    "attributes": {
+      "gen_ai.system": "anthropic",
+      "gen_ai.request.model": "claude-haiku-4-5-20251001",
+      "gen_ai.usage.input_tokens": 54,
+      "gen_ai.usage.output_tokens": 180,
+      "gen_ai.usage.cost_usd": 0.000954,
+      "app.alert_id": "ALERT-003",
+      "app.simulated_latency_ms": 108.5
+    },
+    "duration_ms": 0.05
+  },
+  {
+    "name": "rca_agent.get_metrics_window",
+    "attributes": {
+      "app.alert_id": "ALERT-004",
+      "app.tool": "get_metrics_window"
+    },
+    "duration_ms": 1.102
+  },
+  {
+    "name": "rca_agent.get_logs_window",
+    "attributes": {
+      "app.alert_id": "ALERT-004",
+      "app.tool": "get_logs_window",
+      "app.matched_log_lines": 7
+    },
+    "duration_ms": 1.14
+  },
+  {
+    "name": "rca_agent.synthesize_rca",
+    "attributes": {
+      "gen_ai.system": "anthropic",
+      "gen_ai.request.model": "claude-haiku-4-5-20251001",
+      "gen_ai.usage.input_tokens": 72,
+      "gen_ai.usage.output_tokens": 176,
+      "gen_ai.usage.cost_usd": 0.000952,
+      "app.alert_id": "ALERT-004",
+      "app.simulated_latency_ms": 119.2
+    },
+    "duration_ms": 0.025
+  },
+  {
+    "name": "rca_agent.get_metrics_window",
+    "attributes": {
+      "app.alert_id": "ALERT-005",
+      "app.tool": "get_metrics_window"
+    },
+    "duration_ms": 0.72
+  },
+  {
+    "name": "rca_agent.get_logs_window",
+    "attributes": {
+      "app.alert_id": "ALERT-005",
+      "app.tool": "get_logs_window",
+      "app.matched_log_lines": 11
+    },
+    "duration_ms": 1.008
+  },
+  {
+    "name": "rca_agent.synthesize_rca",
+    "attributes": {
+      "gen_ai.system": "anthropic",
+      "gen_ai.request.model": "claude-haiku-4-5-20251001",
+      "gen_ai.usage.input_tokens": 74,
+      "gen_ai.usage.output_tokens": 180,
+      "gen_ai.usage.cost_usd": 0.000974,
+      "app.alert_id": "ALERT-005",
+      "app.simulated_latency_ms": 290.7
+    },
+    "duration_ms": 0.017
+  },
+  {
+    "name": "rca_agent.get_metrics_window",
+    "attributes": {
+      "app.alert_id": "ALERT-006",
+      "app.tool": "get_metrics_window"
+    },
+    "duration_ms": 0.59
+  },
+  {
+    "name": "rca_agent.get_logs_window",
+    "attributes": {
+      "app.alert_id": "ALERT-006",
+      "app.tool": "get_logs_window",
+      "app.matched_log_lines": 5
+    },
+    "duration_ms": 1.131
+  },
+  {
+    "name": "rca_agent.synthesize_rca",
+    "attributes": {
+      "gen_ai.system": "anthropic",
+      "gen_ai.request.model": "claude-haiku-4-5-20251001",
+      "gen_ai.usage.input_tokens": 74,
+      "gen_ai.usage.output_tokens": 179,
+      "gen_ai.usage.cost_usd": 0.000969,
+      "app.alert_id": "ALERT-006",
+      "app.simulated_latency_ms": 175.8
+    },
+    "duration_ms": 0.022
+  },
+  {
+    "name": "rca_agent.get_metrics_window",
+    "attributes": {
+      "app.alert_id": "ALERT-007",
+      "app.tool": "get_metrics_window"
+    },
+    "duration_ms": 0.683
+  },
+  {
+    "name": "rca_agent.get_logs_window",
+    "attributes": {
+      "app.alert_id": "ALERT-007",
+      "app.tool": "get_logs_window",
+      "app.matched_log_lines": 5
+    },
+    "duration_ms": 0.826
+  },
+  {
+    "name": "rca_agent.synthesize_rca",
+    "attributes": {
+      "gen_ai.system": "anthropic",
+      "gen_ai.request.model": "claude-haiku-4-5-20251001",
+      "gen_ai.usage.input_tokens": 60,
+      "gen_ai.usage.output_tokens": 186,
+      "gen_ai.usage.cost_usd": 0.00099,
+      "app.alert_id": "ALERT-007",
+      "app.simulated_latency_ms": 296.7
+    },
+    "duration_ms": 0.017
+  },
+  {
+    "name": "rca_agent.get_metrics_window",
+    "attributes": {
+      "app.alert_id": "ALERT-008",
+      "app.tool": "get_metrics_window"
+    },
+    "duration_ms": 0.53
+  },
+  {
+    "name": "rca_agent.get_logs_window",
+    "attributes": {
+      "app.alert_id": "ALERT-008",
+      "app.tool": "get_logs_window",
+      "app.matched_log_lines": 3
+    },
+    "duration_ms": 0.718
+  },
+  {
+    "name": "rca_agent.synthesize_rca",
+    "attributes": {
+      "gen_ai.system": "anthropic",
+      "gen_ai.request.model": "claude-haiku-4-5-20251001",
+      "gen_ai.usage.input_tokens": 63,
+      "gen_ai.usage.output_tokens": 167,
+      "gen_ai.usage.cost_usd": 0.000898,
+      "app.alert_id": "ALERT-008",
+      "app.simulated_latency_ms": 183.5
+    },
+    "duration_ms": 0.015
+  },
+  {
+    "name": "rca_agent.get_metrics_window",
+    "attributes": {
+      "app.alert_id": "ALERT-009",
+      "app.tool": "get_metrics_window"
+    },
+    "duration_ms": 0.581
+  },
+  {
+    "name": "rca_agent.get_logs_window",
+    "attributes": {
+      "app.alert_id": "ALERT-009",
+      "app.tool": "get_logs_window",
+      "app.matched_log_lines": 5
+    },
+    "duration_ms": 0.7
+  },
+  {
+    "name": "rca_agent.synthesize_rca",
+    "attributes": {
+      "gen_ai.system": "anthropic",
+      "gen_ai.request.model": "claude-haiku-4-5-20251001",
+      "gen_ai.usage.input_tokens": 63,
+      "gen_ai.usage.output_tokens": 166,
+      "gen_ai.usage.cost_usd": 0.000893,
+      "app.alert_id": "ALERT-009",
+      "app.simulated_latency_ms": 260.3
+    },
+    "duration_ms": 0.013
+  },
+  {
+    "name": "rca_agent.get_metrics_window",
+    "attributes": {
+      "app.alert_id": "ALERT-010",
+      "app.tool": "get_metrics_window"
+    },
+    "duration_ms": 0.458
+  },
+  {
+    "name": "rca_agent.get_logs_window",
+    "attributes": {
+      "app.alert_id": "ALERT-010",
+      "app.tool": "get_logs_window",
+      "app.matched_log_lines": 7
+    },
+    "duration_ms": 0.809
+  },
+  {
+    "name": "rca_agent.synthesize_rca",
+    "attributes": {
+      "gen_ai.system": "anthropic",
+      "gen_ai.request.model": "claude-haiku-4-5-20251001",
+      "gen_ai.usage.input_tokens": 62,
+      "gen_ai.usage.output_tokens": 187,
+      "gen_ai.usage.cost_usd": 0.000997,
+      "app.alert_id": "ALERT-010",
+      "app.simulated_latency_ms": 225.9
+    },
+    "duration_ms": 0.016
+  },
+  {
+    "name": "rca_agent.get_metrics_window",
+    "attributes": {
+      "app.alert_id": "ALERT-011",
+      "app.tool": "get_metrics_window"
+    },
+    "duration_ms": 0.46
+  },
+  {
+    "name": "rca_agent.get_logs_window",
+    "attributes": {
+      "app.alert_id": "ALERT-011",
+      "app.tool": "get_logs_window",
+      "app.matched_log_lines": 4
+    },
+    "duration_ms": 0.608
+  },
+  {
+    "name": "rca_agent.synthesize_rca",
+    "attributes": {
+      "gen_ai.system": "anthropic",
+      "gen_ai.request.model": "claude-haiku-4-5-20251001",
+      "gen_ai.usage.input_tokens": 54,
+      "gen_ai.usage.output_tokens": 179,
+      "gen_ai.usage.cost_usd": 0.000949,
+      "app.alert_id": "ALERT-011",
+      "app.simulated_latency_ms": 205.2
+    },
+    "duration_ms": 0.011
+  },
+  {
+    "name": "rca_agent.get_metrics_window",
+    "attributes": {
+      "app.alert_id": "ALERT-012",
+      "app.tool": "get_metrics_window"
+    },
+    "duration_ms": 0.36
+  },
+  {
+    "name": "rca_agent.get_logs_window",
+    "attributes": {
+      "app.alert_id": "ALERT-012",
+      "app.tool": "get_logs_window",
+      "app.matched_log_lines": 14
+    },
+    "duration_ms": 0.632
+  },
+  {
+    "name": "rca_agent.synthesize_rca",
+    "attributes": {
+      "gen_ai.system": "anthropic",
+      "gen_ai.request.model": "claude-haiku-4-5-20251001",
+      "gen_ai.usage.input_tokens": 74,
+      "gen_ai.usage.output_tokens": 181,
+      "gen_ai.usage.cost_usd": 0.000979,
+      "app.alert_id": "ALERT-012",
+      "app.simulated_latency_ms": 124.2
+    },
+    "duration_ms": 0.01
+  },
+  {
+    "name": "rca_agent.get_metrics_window",
+    "attributes": {
+      "app.alert_id": "ALERT-013",
+      "app.tool": "get_metrics_window"
+    },
+    "duration_ms": 0.716
+  },
+  {
+    "name": "rca_agent.get_logs_window",
+    "attributes": {
+      "app.alert_id": "ALERT-013",
+      "app.tool": "get_logs_window",
+      "app.matched_log_lines": 6
+    },
+    "duration_ms": 1.661
+  },
+  {
+    "name": "rca_agent.synthesize_rca",
+    "attributes": {
+      "gen_ai.system": "anthropic",
+      "gen_ai.request.model": "claude-haiku-4-5-20251001",
+      "gen_ai.usage.input_tokens": 70,
+      "gen_ai.usage.output_tokens": 179,
+      "gen_ai.usage.cost_usd": 0.000965,
+      "app.alert_id": "ALERT-013",
+      "app.simulated_latency_ms": 226.7
+    },
+    "duration_ms": 0.022
+  },
+  {
+    "name": "rca_agent.get_metrics_window",
+    "attributes": {
+      "app.alert_id": "ALERT-014",
+      "app.tool": "get_metrics_window"
+    },
+    "duration_ms": 0.761
+  },
+  {
+    "name": "rca_agent.get_logs_window",
+    "attributes": {
+      "app.alert_id": "ALERT-014",
+      "app.tool": "get_logs_window",
+      "app.matched_log_lines": 8
+    },
+    "duration_ms": 0.551
+  },
+  {
+    "name": "rca_agent.synthesize_rca",
+    "attributes": {
+      "gen_ai.system": "anthropic",
+      "gen_ai.request.model": "claude-haiku-4-5-20251001",
+      "gen_ai.usage.input_tokens": 61,
+      "gen_ai.usage.output_tokens": 168,
+      "gen_ai.usage.cost_usd": 0.000901,
+      "app.alert_id": "ALERT-014",
+      "app.simulated_latency_ms": 230.3
+    },
+    "duration_ms": 0.028
+  }
+]

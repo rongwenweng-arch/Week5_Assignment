@@ -1,0 +1,339 @@
+2025-11-03 00:16:00 INFO handled request in 69ms
+2025-11-03 00:20:00 INFO health check ok
+2025-11-03 00:39:00 DEBUG gc pause 87ms
+2025-11-03 00:48:00 INFO cache hit for key session:7915
+2025-11-03 00:53:00 INFO health check ok
+2025-11-03 00:57:00 DEBUG gc pause 57ms
+2025-11-03 00:58:00 INFO handled request in 87ms
+2025-11-03 01:05:00 DEBUG gc pause 88ms
+2025-11-03 01:20:00 ERROR OOM killer invoked for pid 4378
+2025-11-03 01:21:00 ERROR OOM killer invoked for pid 6749
+2025-11-03 01:22:00 CRITICAL process terminated: out of memory
+2025-11-03 01:23:00 CRITICAL process terminated: out of memory
+2025-11-03 01:24:00 CRITICAL process terminated: out of memory
+2025-11-03 01:25:00 CRITICAL process terminated: out of memory
+2025-11-03 01:28:00 CRITICAL process terminated: out of memory
+2025-11-03 01:29:00 ERROR OOM killer invoked for pid 7812
+2025-11-03 01:35:00 INFO health check ok
+2025-11-03 01:52:00 INFO handled request in 37ms
+2025-11-03 02:22:00 INFO handled request in 54ms
+2025-11-03 02:29:00 INFO health check ok
+2025-11-03 02:42:00 INFO health check ok
+2025-11-03 02:57:00 INFO cache hit for key session:1431
+2025-11-03 03:01:00 DEBUG gc pause 61ms
+2025-11-03 03:05:00 DEBUG gc pause 65ms
+2025-11-03 03:17:00 INFO cache hit for key session:7969
+2025-11-03 03:18:00 DEBUG gc pause 16ms
+2025-11-03 03:40:00 WARN retrying after timeout (attempt 5)
+2025-11-03 03:41:00 ERROR downstream call timed out after 4506ms
+2025-11-03 03:42:00 ERROR downstream call timed out after 4695ms
+2025-11-03 03:43:00 ERROR downstream call timed out after 3485ms
+2025-11-03 03:44:00 WARN retrying after timeout (attempt 4)
+2025-11-03 03:45:00 WARN retrying after timeout (attempt 5)
+2025-11-03 04:09:00 DEBUG gc pause 80ms
+2025-11-03 04:24:00 INFO cache hit for key session:2253
+2025-11-03 04:27:00 INFO cache hit for key session:1714
+2025-11-03 04:29:00 DEBUG gc pause 38ms
+2025-11-03 04:37:00 DEBUG gc pause 63ms
+2025-11-03 04:57:00 DEBUG gc pause 48ms
+2025-11-03 05:02:00 INFO health check ok
+2025-11-03 05:03:00 INFO handled request in 39ms
+2025-11-03 05:09:00 INFO handled request in 28ms
+2025-11-03 05:14:00 DEBUG gc pause 28ms
+2025-11-03 05:20:00 INFO health check ok
+2025-11-03 05:34:00 INFO handled request in 42ms
+2025-11-03 05:35:00 DEBUG gc pause 45ms
+2025-11-03 05:37:00 INFO cache hit for key session:5372
+2025-11-03 05:40:00 WARN cpu usage sustained above 90% for 3s
+2025-11-03 05:41:00 WARN cpu usage sustained above 90% for 3s
+2025-11-03 05:42:00 INFO autoscaler considering scale-up
+2025-11-03 05:43:00 WARN cpu usage sustained above 90% for 3s
+2025-11-03 05:44:00 INFO autoscaler considering scale-up
+2025-11-03 05:45:00 INFO autoscaler considering scale-up
+2025-11-03 05:46:00 WARN cpu usage sustained above 90% for 1s
+2025-11-03 05:47:00 WARN cpu usage sustained above 90% for 2s
+2025-11-03 05:49:00 INFO autoscaler considering scale-up
+2025-11-03 05:50:00 INFO autoscaler considering scale-up
+2025-11-03 05:51:00 WARN cpu usage sustained above 90% for 1s
+2025-11-03 05:52:00 DEBUG gc pause 23ms
+2025-11-03 05:53:00 INFO autoscaler considering scale-up
+2025-11-03 05:54:00 INFO handled request in 23ms
+2025-11-03 05:58:00 INFO health check ok
+2025-11-03 06:01:00 DEBUG gc pause 35ms
+2025-11-03 06:22:00 DEBUG gc pause 58ms
+2025-11-03 06:40:00 INFO cache hit for key session:1878
+2025-11-03 06:44:00 INFO handled request in 21ms
+2025-11-03 06:45:00 DEBUG gc pause 23ms
+2025-11-03 06:56:00 INFO cache hit for key session:4191
+2025-11-03 07:03:00 INFO health check ok
+2025-11-03 07:04:00 INFO cache hit for key session:9610
+2025-11-03 07:10:00 DEBUG gc pause 84ms
+2025-11-03 07:25:00 INFO cache hit for key session:2778
+2025-11-03 07:27:00 INFO cache hit for key session:9854
+2025-11-03 07:38:00 INFO handled request in 22ms
+2025-11-03 07:50:00 ERROR deadlock detected in transaction 925
+2025-11-03 07:51:00 CRITICAL database deadlock, rolling back transaction 245
+2025-11-03 07:52:00 CRITICAL database deadlock, rolling back transaction 776
+2025-11-03 07:53:00 ERROR deadlock detected in transaction 553
+2025-11-03 07:54:00 CRITICAL database deadlock, rolling back transaction 981
+2025-11-03 07:55:00 CRITICAL database deadlock, rolling back transaction 528
+2025-11-03 07:57:00 CRITICAL database deadlock, rolling back transaction 402
+2025-11-03 08:05:00 INFO cache hit for key session:4649
+2025-11-03 08:12:00 INFO cache hit for key session:2380
+2025-11-03 08:17:00 INFO cache hit for key session:1570
+2025-11-03 08:19:00 DEBUG gc pause 22ms
+2025-11-03 08:26:00 INFO handled request in 62ms
+2025-11-03 08:27:00 DEBUG gc pause 56ms
+2025-11-03 08:28:00 INFO health check ok
+2025-11-03 08:39:00 INFO cache hit for key session:5264
+2025-11-03 08:40:00 DEBUG gc pause 42ms
+2025-11-03 09:13:00 INFO handled request in 42ms
+2025-11-03 09:22:00 INFO health check ok
+2025-11-03 09:33:00 INFO health check ok
+2025-11-03 09:43:00 INFO cache hit for key session:8284
+2025-11-03 09:44:00 DEBUG gc pause 88ms
+2025-11-03 09:59:00 INFO cache hit for key session:7939
+2025-11-03 10:10:00 ERROR retries exhausted for downstream call
+2025-11-03 10:11:00 ERROR 503 upstream returned internal server error
+2025-11-03 10:12:00 ERROR retries exhausted for downstream call
+2025-11-03 10:13:00 ERROR 503 upstream returned internal server error
+2025-11-03 10:14:00 ERROR 503 upstream returned internal server error
+2025-11-03 10:15:00 ERROR 503 upstream returned internal server error
+2025-11-03 10:16:00 ERROR retries exhausted for downstream call
+2025-11-03 10:17:00 ERROR 503 upstream returned internal server error
+2025-11-03 10:18:00 ERROR 503 upstream returned internal server error
+2025-11-03 10:20:00 ERROR 503 upstream returned internal server error
+2025-11-03 10:21:00 ERROR 503 upstream returned internal server error
+2025-11-03 10:23:00 ERROR 503 upstream returned internal server error
+2025-11-03 10:24:00 ERROR retries exhausted for downstream call
+2025-11-03 10:25:00 ERROR 503 upstream returned internal server error
+2025-11-03 10:26:00 ERROR 503 upstream returned internal server error
+2025-11-03 10:27:00 ERROR retries exhausted for downstream call
+2025-11-03 10:28:00 ERROR retries exhausted for downstream call
+2025-11-03 10:29:00 ERROR 503 upstream returned internal server error
+2025-11-03 10:37:00 INFO handled request in 79ms
+2025-11-03 10:38:00 INFO handled request in 56ms
+2025-11-03 10:40:00 INFO health check ok
+2025-11-03 10:42:00 INFO cache hit for key session:8889
+2025-11-03 11:06:00 INFO handled request in 48ms
+2025-11-03 11:10:00 INFO handled request in 84ms
+2025-11-03 11:34:00 DEBUG gc pause 87ms
+2025-11-03 11:43:00 INFO health check ok
+2025-11-03 11:44:00 DEBUG gc pause 88ms
+2025-11-03 11:50:00 DEBUG gc pause 81ms
+2025-11-03 12:00:00 INFO health check ok
+2025-11-03 12:12:00 INFO handled request in 26ms
+2025-11-03 12:13:00 INFO handled request in 38ms
+2025-11-03 12:20:00 INFO cache hit for key session:1961
+2025-11-03 12:39:00 DEBUG gc pause 42ms
+2025-11-03 12:40:00 CRITICAL disk usage at 95%, write failures occurring
+2025-11-03 12:41:00 ERROR ENOSPC: no space left on device /var/log
+2025-11-03 12:42:00 ERROR ENOSPC: no space left on device /var/log
+2025-11-03 12:44:00 CRITICAL disk usage at 95%, write failures occurring
+2025-11-03 12:50:00 DEBUG gc pause 34ms
+2025-11-03 13:05:00 INFO handled request in 72ms
+2025-11-03 13:08:00 INFO health check ok
+2025-11-03 13:15:00 INFO health check ok
+2025-11-03 13:22:00 DEBUG gc pause 28ms
+2025-11-03 13:36:00 INFO cache hit for key session:6348
+2025-11-03 13:55:00 INFO cache hit for key session:6279
+2025-11-03 14:01:00 INFO cache hit for key session:1861
+2025-11-03 14:08:00 INFO health check ok
+2025-11-03 14:14:00 DEBUG gc pause 89ms
+2025-11-03 14:25:00 DEBUG gc pause 15ms
+2025-11-03 14:38:00 DEBUG gc pause 57ms
+2025-11-03 14:41:00 INFO health check ok
+2025-11-03 14:42:00 INFO handled request in 51ms
+2025-11-03 14:43:00 INFO handled request in 48ms
+2025-11-03 14:45:00 INFO cache hit for key session:2063
+2025-11-03 14:49:00 INFO handled request in 47ms
+2025-11-03 14:50:00 INFO cache hit for key session:9641
+2025-11-03 14:52:00 DEBUG gc pause 82ms
+2025-11-03 14:53:00 INFO health check ok
+2025-11-03 15:00:00 ERROR request dropped: rate limit exceeded
+2025-11-03 15:01:00 WARN 429 rate limited by upstream provider
+2025-11-03 15:02:00 ERROR request dropped: rate limit exceeded
+2025-11-03 15:04:00 WARN 429 rate limited by upstream provider
+2025-11-03 15:05:00 WARN 429 rate limited by upstream provider
+2025-11-03 15:06:00 WARN 429 rate limited by upstream provider
+2025-11-03 15:07:00 ERROR request dropped: rate limit exceeded
+2025-11-03 15:08:00 WARN 429 rate limited by upstream provider
+2025-11-03 15:15:00 INFO handled request in 67ms
+2025-11-03 15:17:00 INFO handled request in 73ms
+2025-11-03 15:21:00 INFO handled request in 46ms
+2025-11-03 15:29:00 INFO handled request in 20ms
+2025-11-03 15:30:00 INFO health check ok
+2025-11-03 15:42:00 DEBUG gc pause 50ms
+2025-11-03 15:47:00 INFO cache hit for key session:6681
+2025-11-03 15:51:00 INFO handled request in 51ms
+2025-11-03 15:56:00 INFO health check ok
+2025-11-03 16:04:00 INFO cache hit for key session:1579
+2025-11-03 16:07:00 DEBUG gc pause 41ms
+2025-11-03 16:19:00 DEBUG gc pause 43ms
+2025-11-03 16:24:00 INFO health check ok
+2025-11-03 16:47:00 DEBUG gc pause 30ms
+2025-11-03 16:49:00 INFO handled request in 47ms
+2025-11-03 16:52:00 INFO handled request in 66ms
+2025-11-03 16:54:00 INFO handled request in 70ms
+2025-11-03 16:56:00 INFO handled request in 64ms
+2025-11-03 17:05:00 INFO handled request in 41ms
+2025-11-03 17:07:00 DEBUG gc pause 79ms
+2025-11-03 17:20:00 ERROR ECONNREFUSED connecting to cache-node-3
+2025-11-03 17:21:00 ERROR ECONNREFUSED connecting to cache-node-3
+2025-11-03 17:22:00 CRITICAL connection refused to db-primary:5432
+2025-11-03 17:23:00 ERROR ECONNREFUSED connecting to cache-node-3
+2025-11-03 17:25:00 ERROR ECONNREFUSED connecting to cache-node-3
+2025-11-03 17:26:00 ERROR ECONNREFUSED connecting to cache-node-3
+2025-11-03 17:29:00 ERROR ECONNREFUSED connecting to cache-node-3
+2025-11-03 17:30:00 CRITICAL connection refused to db-primary:5432
+2025-11-03 17:31:00 ERROR ECONNREFUSED connecting to cache-node-3
+2025-11-03 17:45:00 INFO health check ok
+2025-11-03 17:46:00 INFO cache hit for key session:8229
+2025-11-03 18:05:00 INFO handled request in 80ms
+2025-11-03 18:25:00 INFO cache hit for key session:9289
+2025-11-03 18:28:00 INFO handled request in 64ms
+2025-11-03 18:34:00 INFO handled request in 88ms
+2025-11-03 18:58:00 INFO handled request in 73ms
+2025-11-03 19:02:00 DEBUG gc pause 35ms
+2025-11-03 19:07:00 INFO health check ok
+2025-11-03 19:12:00 INFO handled request in 38ms
+2025-11-03 19:24:00 INFO health check ok
+2025-11-03 19:27:00 INFO handled request in 79ms
+2025-11-03 19:35:00 DEBUG gc pause 50ms
+2025-11-03 19:40:00 WARN cpu usage sustained above 90% for 1s
+2025-11-03 19:42:00 INFO autoscaler considering scale-up
+2025-11-03 19:43:00 INFO autoscaler considering scale-up
+2025-11-03 19:44:00 WARN cpu usage sustained above 90% for 4s
+2025-11-03 20:01:00 DEBUG gc pause 34ms
+2025-11-03 20:04:00 INFO handled request in 57ms
+2025-11-03 20:12:00 INFO health check ok
+2025-11-03 20:14:00 INFO handled request in 27ms
+2025-11-03 20:19:00 DEBUG gc pause 51ms
+2025-11-03 20:27:00 INFO handled request in 37ms
+2025-11-03 20:40:00 DEBUG gc pause 74ms
+2025-11-03 20:47:00 DEBUG gc pause 57ms
+2025-11-03 20:56:00 INFO health check ok
+2025-11-03 20:58:00 DEBUG gc pause 34ms
+2025-11-03 21:01:00 DEBUG gc pause 77ms
+2025-11-03 21:27:00 INFO cache hit for key session:7834
+2025-11-03 21:28:00 DEBUG gc pause 86ms
+2025-11-03 21:34:00 DEBUG gc pause 17ms
+2025-11-03 21:41:00 INFO handled request in 64ms
+2025-11-03 21:43:00 DEBUG gc pause 47ms
+2025-11-03 21:45:00 INFO cache hit for key session:7436
+2025-11-03 21:50:00 INFO cache hit for key session:7343
+2025-11-03 21:55:00 INFO health check ok
+2025-11-03 21:56:00 INFO health check ok
+2025-11-03 22:12:00 INFO cache hit for key session:4661
+2025-11-03 22:20:00 ERROR retries exhausted for downstream call
+2025-11-03 22:22:00 ERROR retries exhausted for downstream call
+2025-11-03 22:24:00 ERROR retries exhausted for downstream call
+2025-11-03 22:25:00 ERROR retries exhausted for downstream call
+2025-11-03 22:26:00 ERROR 503 upstream returned internal server error
+2025-11-03 22:28:00 ERROR retries exhausted for downstream call
+2025-11-03 22:29:00 ERROR 503 upstream returned internal server error
+2025-11-03 22:30:00 ERROR retries exhausted for downstream call
+2025-11-03 22:31:00 ERROR retries exhausted for downstream call
+2025-11-03 22:32:00 ERROR 503 upstream returned internal server error
+2025-11-03 22:33:00 ERROR 503 upstream returned internal server error
+2025-11-03 22:34:00 ERROR retries exhausted for downstream call
+2025-11-03 22:35:00 ERROR 503 upstream returned internal server error
+2025-11-03 22:36:00 DEBUG gc pause 56ms
+2025-11-03 22:38:00 INFO cache hit for key session:4157
+2025-11-03 22:43:00 INFO handled request in 73ms
+2025-11-03 22:53:00 INFO handled request in 16ms
+2025-11-03 22:56:00 INFO health check ok
+2025-11-03 23:07:00 INFO health check ok
+2025-11-03 23:19:00 INFO handled request in 42ms
+2025-11-03 23:21:00 DEBUG gc pause 27ms
+2025-11-03 23:30:00 INFO cache hit for key session:8365
+2025-11-03 23:42:00 DEBUG gc pause 89ms
+2025-11-03 23:45:00 INFO handled request in 27ms
+2025-11-03 23:49:00 INFO handled request in 47ms
+2025-11-04 00:06:00 INFO handled request in 18ms
+2025-11-04 00:10:00 INFO cache hit for key session:4215
+2025-11-04 00:12:00 INFO handled request in 41ms
+2025-11-04 00:15:00 DEBUG gc pause 31ms
+2025-11-04 00:18:00 INFO health check ok
+2025-11-04 00:19:00 INFO cache hit for key session:1609
+2025-11-04 00:43:00 DEBUG gc pause 84ms
+2025-11-04 01:02:00 INFO cache hit for key session:7355
+2025-11-04 01:10:00 INFO cache hit for key session:3106
+2025-11-04 01:11:00 INFO cache hit for key session:3148
+2025-11-04 01:20:00 ERROR downstream call timed out after 832ms
+2025-11-04 01:21:00 ERROR downstream call timed out after 4485ms
+2025-11-04 01:22:00 ERROR downstream call timed out after 2651ms
+2025-11-04 01:23:00 ERROR downstream call timed out after 3378ms
+2025-11-04 01:24:00 WARN retrying after timeout (attempt 5)
+2025-11-04 01:25:00 ERROR downstream call timed out after 2848ms
+2025-11-04 01:37:00 INFO cache hit for key session:1963
+2025-11-04 01:47:00 INFO health check ok
+2025-11-04 01:58:00 INFO cache hit for key session:9105
+2025-11-04 02:06:00 INFO cache hit for key session:4370
+2025-11-04 02:10:00 INFO handled request in 44ms
+2025-11-04 02:18:00 INFO handled request in 24ms
+2025-11-04 02:21:00 INFO handled request in 40ms
+2025-11-04 02:23:00 INFO health check ok
+2025-11-04 02:27:00 INFO handled request in 57ms
+2025-11-04 02:32:00 DEBUG gc pause 29ms
+2025-11-04 02:40:00 DEBUG gc pause 71ms
+2025-11-04 02:46:00 INFO health check ok
+2025-11-04 03:19:00 DEBUG gc pause 85ms
+2025-11-04 03:23:00 INFO handled request in 69ms
+2025-11-04 03:32:00 DEBUG gc pause 53ms
+2025-11-04 03:37:00 INFO cache hit for key session:1895
+2025-11-04 03:38:00 INFO health check ok
+2025-11-04 03:40:00 INFO health check ok
+2025-11-04 03:43:00 INFO handled request in 36ms
+2025-11-04 03:53:00 INFO cache hit for key session:4872
+2025-11-04 03:55:00 INFO health check ok
+2025-11-04 03:56:00 INFO cache hit for key session:1839
+2025-11-04 04:03:00 DEBUG gc pause 76ms
+2025-11-04 04:10:00 INFO handled request in 69ms
+2025-11-04 04:16:00 INFO health check ok
+2025-11-04 04:20:00 ERROR OOM killer invoked for pid 8956
+2025-11-04 04:21:00 ERROR OOM killer invoked for pid 9195
+2025-11-04 04:22:00 ERROR OOM killer invoked for pid 5147
+2025-11-04 04:23:00 ERROR OOM killer invoked for pid 9120
+2025-11-04 04:24:00 ERROR OOM killer invoked for pid 1402
+2025-11-04 04:27:00 CRITICAL process terminated: out of memory
+2025-11-04 04:29:00 ERROR OOM killer invoked for pid 6951
+2025-11-04 04:30:00 CRITICAL process terminated: out of memory
+2025-11-04 04:39:00 DEBUG gc pause 58ms
+2025-11-04 04:52:00 INFO cache hit for key session:5818
+2025-11-04 04:53:00 INFO cache hit for key session:8478
+2025-11-04 04:55:00 INFO health check ok
+2025-11-04 04:59:00 DEBUG gc pause 17ms
+2025-11-04 05:03:00 INFO handled request in 82ms
+2025-11-04 05:10:00 INFO health check ok
+2025-11-04 05:14:00 INFO health check ok
+2025-11-04 05:26:00 INFO health check ok
+2025-11-04 05:29:00 INFO health check ok
+2025-11-04 05:40:00 INFO cache hit for key session:7499
+2025-11-04 05:51:00 DEBUG gc pause 65ms
+2025-11-04 05:52:00 INFO handled request in 73ms
+2025-11-04 05:56:00 INFO handled request in 74ms
+2025-11-04 05:58:00 DEBUG gc pause 79ms
+2025-11-04 06:12:00 INFO handled request in 75ms
+2025-11-04 06:19:00 DEBUG gc pause 18ms
+2025-11-04 06:31:00 INFO handled request in 28ms
+2025-11-04 06:36:00 DEBUG gc pause 77ms
+2025-11-04 06:52:00 DEBUG gc pause 26ms
+2025-11-04 07:03:00 INFO cache hit for key session:1678
+2025-11-04 07:07:00 INFO cache hit for key session:5839
+2025-11-04 07:11:00 INFO handled request in 43ms
+2025-11-04 07:19:00 INFO handled request in 17ms
+2025-11-04 07:36:00 DEBUG gc pause 61ms
+2025-11-04 08:07:00 INFO handled request in 18ms
+2025-11-04 08:08:00 INFO health check ok
+2025-11-04 08:18:00 INFO handled request in 29ms
+2025-11-04 08:20:00 INFO handled request in 15ms
+2025-11-04 08:27:00 INFO health check ok
+2025-11-04 08:28:00 DEBUG gc pause 79ms
+2025-11-04 08:39:00 INFO health check ok
+2025-11-04 08:53:00 INFO cache hit for key session:1534
+2025-11-04 08:55:00 INFO health check ok
+2025-11-04 09:03:00 INFO cache hit for key session:2083
+2025-11-04 09:09:00 INFO cache hit for key session:5894
+2025-11-04 09:15:00 INFO health check ok
+2025-11-04 09:18:00 DEBUG gc pause 70ms

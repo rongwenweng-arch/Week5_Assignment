@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+
+# Intended but unavailable in this sandbox (no outbound PyPI access) -- see
+# README.md "Environment constraints". If you have network access, installing
+# these and swapping the imports in src/ml_utils.py, src/telemetry.py, and
+# src/rca_agent.py back to the real packages is the only change needed:
+# scikit-learn
+# opentelemetry-sdk
+# opentelemetry-api
+# anthropic
